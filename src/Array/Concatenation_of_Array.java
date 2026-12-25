@@ -1,4 +1,4 @@
-package Array.Q1;
+package Array;
 
 public class Concatenation_of_Array {
         public int[] getConcatenation(int[] nums) {
